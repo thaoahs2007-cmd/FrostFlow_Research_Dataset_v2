@@ -1,0 +1,8 @@
+﻿Policy,Travel distance (m/move),Inter-aisle load imbalance (std),Critical aisle-days >= 90% (%),Unassigned pallets,Mean load x height (kg·m),Warning aisle-days 80-90% (%),Same-group adjacency (%),"Putaway distance, urgent pallets U>=0.5 (m)","Putaway distance, very urgent pallets U>=0.8 (m)",Spearman rho (urgency vs. putaway distance)
+Random,20.62,0.074,0.06,2152.0,695.0,0.93,86.7,20.88,20.45,0.029
+Nearest,15.94,0.2733,26.25,88.0,597.6,8.77,92.0,16.85,9.55,0.007
+Class-based (ABC),20.37,0.0831,0.1,2224.0,654.9,1.47,86.9,20.07,15.11,-0.183
+SAW (equal weights),17.87,0.0715,0.04,880.0,342.9,1.91,100.0,15.11,8.23,-0.375
+Entropy weights,16.93,0.1415,0.0,147.0,430.9,14.09,100.0,17.45,8.78,-0.061
+Proposed (CRITIC),17.97,0.114,0.0,147.0,318.6,6.09,100.0,20.28,10.27,0.071
+CRITIC (fixed weights),17.27,0.1587,0.03,57.0,356.8,13.06,100.0,16.98,9.2,-0.124
