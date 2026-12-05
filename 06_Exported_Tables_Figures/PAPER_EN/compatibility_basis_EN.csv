@@ -1,0 +1,29 @@
+﻿Group 1,Group 2,Compatible (1 = yes),Basis
+PACKAGED_FROZEN,RAW_SEAFOOD,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+PACKAGED_FROZEN,RAW_RED_MEAT,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+PACKAGED_FROZEN,RAW_POULTRY,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+PACKAGED_FROZEN,SHELL_EGGS,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+PACKAGED_FROZEN,DAIRY,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently
+PACKAGED_FROZEN,READY_TO_EAT,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently
+PACKAGED_FROZEN,PRODUCE,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently
+RAW_SEAFOOD,RAW_RED_MEAT,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_SEAFOOD,RAW_POULTRY,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_SEAFOOD,SHELL_EGGS,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_SEAFOOD,DAIRY,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_SEAFOOD,READY_TO_EAT,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_SEAFOOD,PRODUCE,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_RED_MEAT,RAW_POULTRY,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_RED_MEAT,SHELL_EGGS,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_RED_MEAT,DAIRY,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_RED_MEAT,READY_TO_EAT,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_RED_MEAT,PRODUCE,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_POULTRY,SHELL_EGGS,0,FDA Food Code 2022 §3-302.11(A)(2): separate different types of raw animal foods from each other
+RAW_POULTRY,DAIRY,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_POULTRY,READY_TO_EAT,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+RAW_POULTRY,PRODUCE,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+SHELL_EGGS,DAIRY,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+SHELL_EGGS,READY_TO_EAT,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+SHELL_EGGS,PRODUCE,0,FDA Food Code 2022 §3-302.11(A)(1): separate raw animal foods from ready-to-eat food
+DAIRY,READY_TO_EAT,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently
+DAIRY,PRODUCE,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently
+READY_TO_EAT,PRODUCE,1,Assumption: two ready-to-eat/packaged groups may be stored adjacently

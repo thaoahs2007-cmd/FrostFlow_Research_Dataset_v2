@@ -1,0 +1,92 @@
+﻿Variant,Indicator,Replications,Mean,SD,95% CI low,95% CI high,Median,Min,Max
+Full method (Proposed),Critical aisle-days >=90% (%),30,0.0017,0.0059,-0.0005,0.0039,0.0,0.0,0.03
+Full method (Proposed),Warning aisle-days 80-90% (%),30,6.423,1.1104,6.0084,6.8376,6.48,4.32,8.93
+Full method (Proposed),Unassigned pallets,30,148.5667,101.4925,110.6688,186.4646,112.0,11.0,347.0
+Full method (Proposed),Unassigned pallets (% of arrivals),30,0.45,0.3057,0.3359,0.5641,0.3395,0.033,1.056
+Full method (Proposed),Travel distance (m/move),30,17.753,0.2298,17.6672,17.8388,17.75,17.21,18.26
+Full method (Proposed),Inter-aisle load imbalance (std),30,0.1156,0.0043,0.114,0.1172,0.1165,0.1087,0.1243
+Full method (Proposed),Peak aisle fill,30,0.8983,0.0171,0.892,0.9047,0.894,0.89,0.973
+Full method (Proposed),Same-group adjacency (%),30,99.9867,0.0346,99.9738,99.9996,100.0,99.9,100.0
+Full method (Proposed),Mean load x height (kg·m),30,316.6067,11.0826,312.4683,320.745,315.45,298.0,345.2
+Full method (Proposed),"Putaway distance, urgent pallets U>=0.5 (m)",30,19.7933,0.7098,19.5283,20.0584,19.695,18.26,21.67
+Full method (Proposed),"Putaway distance, very urgent pallets U>=0.8 (m)",30,14.219,1.7186,13.5773,14.8607,14.09,11.05,17.97
+Full method (Proposed),Spearman rho (urgency U vs. putaway distance),30,0.0724,0.0629,0.049,0.0959,0.067,-0.046,0.228
+Full method (Proposed),"Decision time (ms, machine-dependent)",30,0.6102,0.0491,0.5919,0.6286,0.6205,0.514,0.689
+Without S1 (picking priority),Critical aisle-days >=90% (%),30,0.007,0.022,-0.0012,0.0152,0.0,0.0,0.11
+Without S1 (picking priority),Warning aisle-days 80-90% (%),30,5.0233,1.0231,4.6413,5.4054,5.13,3.46,8.18
+Without S1 (picking priority),Unassigned pallets,30,61.0667,62.3206,37.7958,84.3375,39.5,2.0,307.0
+Without S1 (picking priority),Unassigned pallets (% of arrivals),30,0.1848,0.1883,0.1145,0.2551,0.1205,0.006,0.934
+Without S1 (picking priority),Travel distance (m/move),30,17.6853,0.1556,17.6272,17.7434,17.705,17.26,17.94
+Without S1 (picking priority),Inter-aisle load imbalance (std),30,0.12,0.0044,0.1184,0.1217,0.1205,0.1084,0.1299
+Without S1 (picking priority),Peak aisle fill,30,0.8978,0.0156,0.892,0.9036,0.894,0.89,0.947
+Without S1 (picking priority),Same-group adjacency (%),30,100.0,0.0,100.0,100.0,100.0,100.0,100.0
+Without S1 (picking priority),Mean load x height (kg·m),30,303.8867,10.3179,300.0339,307.7394,303.75,285.2,327.9
+Without S1 (picking priority),"Putaway distance, urgent pallets U>=0.5 (m)",30,18.5933,0.5674,18.3815,18.8052,18.6,17.04,19.76
+Without S1 (picking priority),"Putaway distance, very urgent pallets U>=0.8 (m)",30,16.1873,1.886,15.4831,16.8916,16.36,12.43,19.38
+Without S1 (picking priority),Spearman rho (urgency U vs. putaway distance),30,0.0621,0.049,0.0438,0.0804,0.0655,-0.056,0.15
+Without S1 (picking priority),"Decision time (ms, machine-dependent)",30,1.3235,0.5973,1.1004,1.5466,1.29,0.545,2.409
+Without S2 (product grouping),Critical aisle-days >=90% (%),30,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Without S2 (product grouping),Warning aisle-days 80-90% (%),30,7.6683,1.1669,7.2326,8.104,7.72,5.55,10.7
+Without S2 (product grouping),Unassigned pallets,30,865.2,207.7517,787.6243,942.7757,829.0,533.0,1226.0
+Without S2 (product grouping),Unassigned pallets (% of arrivals),30,2.6206,0.6116,2.3922,2.849,2.5345,1.603,3.688
+Without S2 (product grouping),Travel distance (m/move),30,17.87,0.1806,17.8026,17.9374,17.87,17.51,18.2
+Without S2 (product grouping),Inter-aisle load imbalance (std),30,0.1136,0.0038,0.1122,0.115,0.1132,0.1059,0.1233
+Without S2 (product grouping),Peak aisle fill,30,0.8917,0.002,0.891,0.8925,0.89,0.89,0.894
+Without S2 (product grouping),Same-group adjacency (%),30,89.1967,0.6473,88.955,89.4384,89.3,87.5,90.9
+Without S2 (product grouping),Mean load x height (kg·m),30,354.6433,10.4891,350.7266,358.56,352.75,341.5,378.7
+Without S2 (product grouping),"Putaway distance, urgent pallets U>=0.5 (m)",30,21.2067,0.6963,20.9467,21.4667,21.07,19.86,22.98
+Without S2 (product grouping),"Putaway distance, very urgent pallets U>=0.8 (m)",30,14.793,1.9054,14.0815,15.5045,14.86,11.25,18.74
+Without S2 (product grouping),Spearman rho (urgency U vs. putaway distance),30,0.1683,0.0618,0.1452,0.1914,0.157,0.05,0.309
+Without S2 (product grouping),"Decision time (ms, machine-dependent)",30,1.5569,0.6722,1.3059,1.8079,1.5745,0.555,2.544
+Without S3 (load balancing),Critical aisle-days >=90% (%),30,0.0207,0.0366,0.007,0.0343,0.005,0.0,0.16
+Without S3 (load balancing),Warning aisle-days 80-90% (%),30,30.486,1.3871,29.968,31.004,30.34,28.23,33.97
+Without S3 (load balancing),Unassigned pallets,30,59.8333,50.1357,41.1124,78.5543,48.0,6.0,176.0
+Without S3 (load balancing),Unassigned pallets (% of arrivals),30,0.1811,0.1502,0.125,0.2372,0.1485,0.018,0.52
+Without S3 (load balancing),Travel distance (m/move),30,16.68,0.2394,16.5906,16.7694,16.715,16.12,17.16
+Without S3 (load balancing),Inter-aisle load imbalance (std),30,0.207,0.0075,0.2042,0.2098,0.2058,0.1956,0.2254
+Without S3 (load balancing),Peak aisle fill,30,0.9256,0.0389,0.9111,0.9401,0.9035,0.894,1.0
+Without S3 (load balancing),Same-group adjacency (%),30,99.9733,0.045,99.9565,99.9901,100.0,99.9,100.0
+Without S3 (load balancing),Mean load x height (kg·m),30,323.76,13.2619,318.8079,328.7121,322.15,304.7,357.6
+Without S3 (load balancing),"Putaway distance, urgent pallets U>=0.5 (m)",30,17.133,0.6249,16.8997,17.3663,17.12,15.5,18.63
+Without S3 (load balancing),"Putaway distance, very urgent pallets U>=0.8 (m)",30,15.195,1.9872,14.453,15.937,15.345,11.15,18.08
+Without S3 (load balancing),Spearman rho (urgency U vs. putaway distance),30,-0.026,0.0518,-0.0454,-0.0066,-0.023,-0.128,0.069
+Without S3 (load balancing),"Decision time (ms, machine-dependent)",30,1.4403,0.5171,1.2472,1.6333,1.575,0.628,2.017
+Without S4 (rack-level safety),Critical aisle-days >=90% (%),30,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Without S4 (rack-level safety),Warning aisle-days 80-90% (%),30,6.0293,1.4699,5.4805,6.5782,6.025,3.14,9.75
+Without S4 (rack-level safety),Unassigned pallets,30,32.6,40.8636,17.3413,47.8587,14.5,1.0,152.0
+Without S4 (rack-level safety),Unassigned pallets (% of arrivals),30,0.0986,0.1229,0.0527,0.1445,0.0445,0.003,0.439
+Without S4 (rack-level safety),Travel distance (m/move),30,17.6617,0.2282,17.5765,17.7469,17.66,17.05,18.1
+Without S4 (rack-level safety),Inter-aisle load imbalance (std),30,0.1173,0.0039,0.1159,0.1188,0.1173,0.1098,0.1262
+Without S4 (rack-level safety),Peak aisle fill,30,0.8905,0.0017,0.8899,0.8912,0.89,0.89,0.898
+Without S4 (rack-level safety),Same-group adjacency (%),30,99.99,0.0305,99.9786,100.0014,100.0,99.9,100.0
+Without S4 (rack-level safety),Mean load x height (kg·m),30,520.0667,12.4516,515.4172,524.7162,518.0,498.9,554.6
+Without S4 (rack-level safety),"Putaway distance, urgent pallets U>=0.5 (m)",30,20.205,0.7936,19.9087,20.5013,20.085,18.38,22.26
+Without S4 (rack-level safety),"Putaway distance, very urgent pallets U>=0.8 (m)",30,13.984,1.8805,13.2818,14.6862,13.96,10.73,18.5
+Without S4 (rack-level safety),Spearman rho (urgency U vs. putaway distance),30,0.1092,0.0681,0.0838,0.1347,0.106,-0.048,0.267
+Without S4 (rack-level safety),"Decision time (ms, machine-dependent)",30,1.4714,0.2768,1.368,1.5747,1.4675,0.8,1.976
+Without S5 (travel distance),Critical aisle-days >=90% (%),30,0.0097,0.0222,0.0014,0.018,0.0,0.0,0.08
+Without S5 (travel distance),Warning aisle-days 80-90% (%),30,2.7507,0.6724,2.4996,3.0017,2.725,1.48,4.73
+Without S5 (travel distance),Unassigned pallets,30,178.3667,86.7722,145.9654,210.7679,158.5,38.0,373.0
+Without S5 (travel distance),Unassigned pallets (% of arrivals),30,0.5405,0.261,0.4431,0.6379,0.475,0.117,1.135
+Without S5 (travel distance),Travel distance (m/move),30,19.295,0.1862,19.2255,19.3645,19.29,18.94,19.82
+Without S5 (travel distance),Inter-aisle load imbalance (std),30,0.0775,0.0041,0.076,0.079,0.0776,0.07,0.0872
+Without S5 (travel distance),Peak aisle fill,30,0.9041,0.0284,0.8935,0.9147,0.898,0.875,1.0
+Without S5 (travel distance),Same-group adjacency (%),30,100.0,0.0,100.0,100.0,100.0,100.0,100.0
+Without S5 (travel distance),Mean load x height (kg·m),30,310.7,12.0332,306.2067,315.1933,310.65,285.7,331.2
+Without S5 (travel distance),"Putaway distance, urgent pallets U>=0.5 (m)",30,13.6483,0.5403,13.4466,13.8501,13.64,12.43,14.58
+Without S5 (travel distance),"Putaway distance, very urgent pallets U>=0.8 (m)",30,9.0533,0.9701,8.6911,9.4156,9.12,6.74,11.06
+Without S5 (travel distance),Spearman rho (urgency U vs. putaway distance),30,-0.6171,0.0269,-0.6271,-0.607,-0.619,-0.674,-0.564
+Without S5 (travel distance),"Decision time (ms, machine-dependent)",30,2.0916,0.6512,1.8484,2.3347,2.147,0.996,2.922
+Without critical-aisle rule,Critical aisle-days >=90% (%),30,1.0343,0.5125,0.843,1.2257,0.885,0.18,2.46
+Without critical-aisle rule,Warning aisle-days 80-90% (%),30,5.9173,0.8745,5.5908,6.2439,6.085,3.79,7.43
+Without critical-aisle rule,Unassigned pallets,30,121.0667,98.5435,84.27,157.8634,82.5,19.0,385.0
+Without critical-aisle rule,Unassigned pallets (% of arrivals),30,0.3668,0.2975,0.2557,0.4778,0.253,0.057,1.172
+Without critical-aisle rule,Travel distance (m/move),30,17.6303,0.2119,17.5512,17.7094,17.61,17.09,18.14
+Without critical-aisle rule,Inter-aisle load imbalance (std),30,0.1197,0.0049,0.1178,0.1215,0.1199,0.1088,0.1286
+Without critical-aisle rule,Peak aisle fill,30,0.9844,0.0172,0.978,0.9909,0.9865,0.943,1.0
+Without critical-aisle rule,Same-group adjacency (%),30,100.0,0.0,100.0,100.0,100.0,100.0,100.0
+Without critical-aisle rule,Mean load x height (kg·m),30,313.3667,11.6588,309.0132,317.7201,312.25,295.9,343.9
+Without critical-aisle rule,"Putaway distance, urgent pallets U>=0.5 (m)",30,19.6647,0.7158,19.3974,19.932,19.525,18.19,21.41
+Without critical-aisle rule,"Putaway distance, very urgent pallets U>=0.8 (m)",30,14.249,1.7484,13.5961,14.9019,14.29,11.04,17.9
+Without critical-aisle rule,Spearman rho (urgency U vs. putaway distance),30,0.0805,0.0673,0.0553,0.1056,0.0705,-0.032,0.225
+Without critical-aisle rule,"Decision time (ms, machine-dependent)",30,1.0516,0.5951,0.8293,1.2738,0.5265,0.499,1.988

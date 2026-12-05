@@ -1,0 +1,6 @@
+﻿Criterion,Fixed weight
+S1 Picking priority,0.0918
+S2 Product grouping,0.3244
+S3 Load balancing,0.2036
+S4 Rack-level safety,0.129
+S5 Travel distance,0.2512

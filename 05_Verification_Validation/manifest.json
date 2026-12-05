@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "n_rows": 120,
+  "provenance_counts": {
+    "original_saved_result": 120
+  },
+  "simulator_sha256": "fd20c36fbe5fdcf692ce3161b7b025443c49d80c6fcb14c57abd053bd2d48440",
+  "fixed_weights_sha256": "d3a1bf6259ca291d71ada1392bb991a54e7d5094b2a012fc595520a27a649152",
+  "baseline_consistency_failures": 0,
+  "precal_summary_failures": null,
+  "note": "Only aggregate KPIs. Review permissions before sharing. Do not use mismatching reruns as original data."
+}

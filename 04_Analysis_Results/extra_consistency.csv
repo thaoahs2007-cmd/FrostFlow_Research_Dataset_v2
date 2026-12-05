@@ -1,0 +1,25 @@
+check,metric,max_abs_diff
+CHECK_PROPOSED vs PROPOSED,pct_aisle_days_red,0.0
+CHECK_PROPOSED vs PROPOSED,pct_aisle_days_yellow,0.0
+CHECK_PROPOSED vs PROPOSED,overflow_pallets,0.0
+CHECK_PROPOSED vs PROPOSED,overflow_rate_pct,0.0
+CHECK_PROPOSED vs PROPOSED,travel_m_per_move,0.0
+CHECK_PROPOSED vs PROPOSED,aisle_fill_std,0.0
+CHECK_PROPOSED vs PROPOSED,max_aisle_fill,0.0
+CHECK_PROPOSED vs PROPOSED,same_group_neighbors_pct,0.0
+CHECK_PROPOSED vs PROPOSED,kg_x_height_mean,0.0
+CHECK_PROPOSED vs PROPOSED,urgent_travel_m,0.0
+CHECK_PROPOSED vs PROPOSED,very_urgent_travel_m,0.0
+CHECK_PROPOSED vs PROPOSED,spearman_U_travel,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,pct_aisle_days_red,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,pct_aisle_days_yellow,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,overflow_pallets,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,overflow_rate_pct,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,travel_m_per_move,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,aisle_fill_std,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,max_aisle_fill,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,same_group_neighbors_pct,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,kg_x_height_mean,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,urgent_travel_m,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,very_urgent_travel_m,0.0
+CHECK_FIXED_ON vs CRITIC_STATIC,spearman_U_travel,0.0

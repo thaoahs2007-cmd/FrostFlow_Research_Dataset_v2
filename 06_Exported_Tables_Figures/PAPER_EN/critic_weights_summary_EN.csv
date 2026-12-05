@@ -1,0 +1,9 @@
+﻿Statistic,S1 Picking priority,S2 Product grouping,S3 Load balancing,S4 Rack-level safety,S5 Travel distance
+n (decisions sampled),660.0,660.0,660.0,660.0,660.0
+mean,0.098,0.337,0.182,0.129,0.254
+std,0.078,0.144,0.085,0.105,0.078
+min,0.001,0.0,0.003,0.0,0.061
+Q1 (25%),0.039,0.253,0.123,0.052,0.203
+Median,0.075,0.314,0.175,0.111,0.24
+Q3 (75%),0.157,0.448,0.235,0.166,0.304
+max,0.46,0.734,0.488,0.593,0.655

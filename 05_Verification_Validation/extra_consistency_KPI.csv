@@ -1,0 +1,25 @@
+check,metric,n_pairs,max_abs_diff,status
+CHECK_PROPOSED vs PROPOSED,pct_aisle_days_red,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,pct_aisle_days_yellow,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,overflow_pallets,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,overflow_rate_pct,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,travel_m_per_move,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,aisle_fill_std,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,max_aisle_fill,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,same_group_neighbors_pct,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,kg_x_height_mean,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,urgent_travel_m,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,very_urgent_travel_m,30,0.0,PASS
+CHECK_PROPOSED vs PROPOSED,spearman_U_travel,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,pct_aisle_days_red,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,pct_aisle_days_yellow,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,overflow_pallets,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,overflow_rate_pct,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,travel_m_per_move,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,aisle_fill_std,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,max_aisle_fill,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,same_group_neighbors_pct,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,kg_x_height_mean,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,urgent_travel_m,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,very_urgent_travel_m,30,0.0,PASS
+CHECK_FIXED_ON vs CRITIC_STATIC,spearman_U_travel,30,0.0,PASS
