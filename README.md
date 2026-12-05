@@ -72,4 +72,4 @@ See `04_Analysis_Results/replications_summary.csv`, `factorial_summary.csv`, `ab
 
 Code: MIT (see `LICENSE`). Results and reports: CC BY 4.0 unless stated otherwise.
 If you use this material, please cite the manuscript and the Zenodo archive
-(DOI: *to be added after the first release*).
+(DOI: 10.5281/zenodo.24862522).
