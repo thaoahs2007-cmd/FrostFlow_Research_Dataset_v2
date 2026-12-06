@@ -22,7 +22,7 @@ BASE = Path(__file__).resolve().parent
 # =====================================================================
 FONT = "Times New Roman"   # ví dụ: "Times New Roman", "Arial", "Calibri", "DejaVu Sans"
 FONT_SIZE = 9              # cỡ chữ chung (nhãn, số); tiêu đề hình = FONT_SIZE + 2
-TITLE_POS = "bottom"          # "top" = trên hình · "bottom" = dưới hình · "none" = không in tiêu đề
+TITLE_POS = "none"          # "top" = trên hình · "bottom" = dưới hình · "none" = không in tiêu đề
 TITLE_ALIGN = "center"       # "left" = canh trái · "center" = canh giữa
 TITLE_BOLD = True          # True = in đậm · False = chữ thường
 # =====================================================================
