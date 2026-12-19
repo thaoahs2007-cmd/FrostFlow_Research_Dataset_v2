@@ -1,0 +1,38 @@
+# Restricted inputs and private/generated artifacts; do not upload.
+train.csv
+items.csv
+stores.csv
+cold_demand_daily.csv
+sku_*.csv
+pallet_flows.csv
+assignments.csv
+products.csv
+aisles.csv
+departments.csv
+FoodKeeper Data.json
+01_Raw_Data/
+_work/
+_backup_*/
+replications/
+extra_replications/
+calibration/
+__pycache__/
+*.pyc
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*PRIVATE*
+*Internal*
+.env
+.env.*
+*.pem
+*.key
+
+# Hold detailed daily outputs and internal work out of the public upload.
+aisle_fill_*.csv
+occupancy_daily*.csv
+old_versions/
+07_Internal_Audit/
+*.docx
+*.tex
