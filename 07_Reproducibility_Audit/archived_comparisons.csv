@@ -1,0 +1,12 @@
+file,rows,columns,status,non_CI_different_cells,CI_different_cells,max_abs_CI_difference
+replications_summary.csv,98,10,PASS_WITH_CI_ROUNDING_DIFFERENCE,0,22,0.000300000007
+replications_tests.csv,72,12,PASS,0,0,0
+factorial_raw.csv,240,17,PASS,0,0,0
+factorial_summary.csv,104,12,PASS_WITH_CI_ROUNDING_DIFFERENCE,0,9,0.0002000000001
+factorial_tests.csv,156,13,PASS,0,0,0
+ablation_raw.csv,210,15,PASS,0,0,0
+ablation_summary.csv,91,10,PASS_WITH_CI_ROUNDING_DIFFERENCE,0,6,0.0001
+ablation_tests.csv,72,13,PASS,0,0,0
+precal_summary.csv,78,10,PASS_WITH_CI_ROUNDING_DIFFERENCE,0,4,0.0001
+precal_tests.csv,48,13,PASS,0,0,0
+extra_consistency.csv,24,3,PASS,0,0,0

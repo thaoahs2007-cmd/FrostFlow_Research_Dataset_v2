@@ -1,84 +1,61 @@
 # FrostFlow: dynamic CRITIC-based putaway assignment for food cold warehouses
 
-Simulation code, seed-level results and verification reports accompanying the manuscript
-*Adaptive CRITIC-based storage location assignment in food cold warehouses: operational trade-offs under compatibility and capacity constraints*.
+Simulation code, seed-level results and verification reports accompanying the manuscript *Adaptive CRITIC-based storage location assignment in food cold warehouses: operational trade-offs under compatibility and capacity constraints*.
 
-FrostFlow filters infeasible locations with five mandatory placement constraints (H1–H5), ranks the
-remaining candidates with five criteria (S1 picking priority, S2 grouping, S3 load balancing,
-S4 rack level, S5 proximity) weighted per decision by CRITIC, and conditionally excludes aisles that
-would become critically full. It is compared with six benchmark policies (Random, Nearest, ABC-class,
-SAW-Equal, Entropy, Retrospective CRITIC-fixed) on semi-synthetic data.
+**Archive:** https://doi.org/10.5281/zenodo.24862521 (always resolves to the latest archived version).
 
-> **Scope.** The data are semi-synthetic: real retail demand (Corporación Favorita) combined with
-> public storage parameters (USDA FoodKeeper) and documented warehouse assumptions. There is no
-> validation against a real warehouse. Verification here means software and numerical consistency,
-> not physical or regulatory compliance.
+FrostFlow filters infeasible storage locations using five mandatory placement constraints (H1–H5), evaluates feasible candidates using five criteria, applies a conditional critical-aisle exclusion rule, and ranks retained candidates using decision-specific CRITIC weights. The main experiment compares seven policies: Random, Nearest, Class-based (ABC), SAW-Equal, Entropy, Retrospective CRITIC-fixed and FrostFlow.
 
-**Archive:** https://doi.org/10.5281/zenodo.24862521 (always resolves to the latest version).
+The study combines observed retail demand with simulated warehouse attributes, inventory flows and model assumptions. The verification and numerical consistency checks do not establish field validation, physical safety or regulatory compliance.
 
-## Repository layout
+## Repository contents
 
-| Folder | Content |
+| Directory | Contents |
 |---|---|
-| `02_Source_Code/` | Python simulator and the 15-step pipeline (`run_all.py`), verification script, figure and export scripts, `make_frontier_figure.py`, the base warehouse layout (`warehouse_layout.json`, generated from seed 42 and fixed for all 30 seeds) and the table of parameter sources (`parameter_sources_EN.xlsx`) |
-| `04_Analysis_Results/` | Seed-level and summary results: 7 policies x 30 seeds (`replications_*`), 4x2 factorial (`factorial_*`), multi-seed ablation (`ablation_*`), independently pre-calibrated fixed weights (`precal_*`, `fixed_weights.json`), sensitivity analyses, base-case CRITIC weight summary and daily occupancy |
-| `05_Verification_Validation/` | Event-replay verification report (seed 42), consistency checks, manifest with file hashes |
-| `06_Exported_Tables_Figures/` | Figures (`fig1`–`fig7`) and tables used in the manuscript |
+| `02_Source_Code/` | Python preprocessing, simulation, analysis, verification and figure scripts, dependency list, base layout (`warehouse_layout.json`) and parameter sources (`parameter_sources.xlsx`). |
+| `04_Analysis_Results/` | Primary, factorial, ablation, pre-calibration and sensitivity results, including seed-level records and statistical comparisons. |
+| `05_Verification_Validation/` | Archived real-input verification report, consistency checks and manifest. |
+| `06_Exported_Tables_Figures/` | Selected aggregate tables. Earlier figures already in the online repository may use legacy labels or numbering; no new figure files are included in this package. |
+| `07_Reproducibility_Audit/` | Archive-only statistical audit, synthetic fixture report, and bootstrap evidence. |
 
-## Experimental design (short)
+## Experimental design
 
-* Evaluation seeds 1–30 (identical pallet streams for all policies within a seed); calibration seeds 101–110 (disjoint from the evaluation seeds); seed 42 for the base case and local sensitivity analysis.
-* The 152-SKU set and the base warehouse layout are fixed; the seed changes shelf lives, masses, order-cycle offsets, blocked locations, meat/poultry zone assignment and random choices.
-* The CRITIC weight vector is logged for a random 2% of post-warm-up decisions. The retrospective fixed weights are the mean of this log; an independent set of fixed weights is calibrated on seeds 101–110.
-* Statistics: exact two-sided Wilcoxon signed-rank test, Holm correction within each family and metric, rank-biserial effect size, t-based 95% confidence intervals.
+- Evaluation: seeds 1–30, with shared pallet streams within each seed.
+- Base case and local sensitivity: seed 42.
+- Pre-calibration: seeds 101–110, separated from evaluation seeds but using the same underlying demand source and base layout.
+- Retrospective CRITIC-fixed uses a replication-specific mean of logged dynamic weights. In the primary experiment, successful post-warm-up decisions are logged with probability 0.02. The pre-calibrated vector is computed from all successful post-warm-up decisions in its calibration seeds.
+- Statistics: paired Wilcoxon signed-rank comparisons, Holm adjustment within comparison families and indicators, rank-biserial correlations and t-based confidence intervals.
 
-## Data that are NOT included
+## Data access
 
-The Favorita data and every file derived from them are not redistributed (competition rules):
-`train.csv`, `items.csv`, `stores.csv`, `cold_demand_daily.csv`, `sku_*.csv`, `pallet_flows.csv`, `assignments.csv`.
-Download the raw files from Kaggle (login and acceptance of the competition rules required):
-<https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting/data>.
-`FoodKeeper Data.json` is public (CC0): <https://catalog.data.gov/dataset/fsis-foodkeeper-data>.
+The original Favorita demand files and designated intermediate SKU- and pallet-level files are not included in the checked repository snapshots. In particular, `train.csv`, `items.csv`, `stores.csv`, `cold_demand_daily.csv`, `sku_*.csv`, `pallet_flows.csv` and `assignments.csv` must not be uploaded as part of the supplementary release.
 
-## How to reproduce
+Obtain the original data separately from the [Corporación Favorita Grocery Sales Forecasting competition](https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting/data) under its applicable access and usage terms and the [USDA FoodKeeper dataset](https://catalog.data.gov/dataset/fsis-foodkeeper-data). The authors must confirm permission for any further distribution of retained aggregate research outputs. The repository license does not grant rights over third-party input data.
 
-Requirements: Python >= 3.10 and `pip install -r 02_Source_Code/requirements.txt`.
+## Reproduction
 
-1. Create an empty working folder and copy **all files of `02_Source_Code/`** into it (the scripts read and write files in the same folder).
-2. Add `train.csv`, `items.csv`, `stores.csv` (Kaggle) and `FoodKeeper Data.json`.
-3. Run `python run_all.py` (all 15 steps). Useful options: `--from N` (restart from step N), `--skip-filter` (skip the slow step 1 if `cold_demand_daily.csv` already exists), `--check` (only compare existing results).
-4. After the pipeline has produced its outputs, run the simulator verification: `python verify_frostflow.py --real --seed 42`.
-5. Figure 6 of the manuscript (two-objective frontier) is drawn from `replications_summary.csv` by `python make_frontier_figure.py`. Figure titles can be switched off with `TITLE_POS = "none"` at the top of `make_figures.py`.
+Use a disposable local working folder so that archived research outputs remain unchanged. Install the dependencies listed in `02_Source_Code/requirements.txt` (Python 3.10 or later is specified in the original instructions).
 
-Environment variables: `FF_REPS` (number of seeds, default 30), `FF_WORKERS` (parallel processes).
-The 30-seed replications and the extra experiments run in parallel and can take from tens of
-minutes to a few hours depending on the number of CPU cores.
+For the full workflow, copy the files in `02_Source_Code/` into a local working folder, place authorized local copies of `train.csv`, `items.csv`, `stores.csv` and `FoodKeeper Data.json` there, and run `python run_all.py`. Run `python verify_frostflow.py --real --seed 42` after the required inputs and outputs are available. The pipeline has 15 steps, as documented in `run_all.py`; use a fresh workspace for a full rerun.
 
-**Without the Favorita data** you can still:
+For archived statistical results, copy `replications_raw.csv` and `extra_raw.csv` from `04_Analysis_Results/` into a disposable folder alongside the analysis scripts. Run `python extra_analysis.py` for supplemental analyses. The `summarise` function in `replications.py` accepts archived primary records; launching `replications.py` as a script initiates simulations instead. The synthetic fixture in `verify_frostflow.py` can also be run without the Favorita source files.
 
-* inspect all seed-level results in `04_Analysis_Results/`;
-* recompute every statistical test and summary from `replications_raw.csv`, `factorial_raw.csv`,
-  `ablation_raw.csv` and `extra_raw.csv`: copy these CSVs next to the scripts from `02_Source_Code/`
-  and run `python extra_analysis.py`;
-* read the verification report in `05_Verification_Validation/`.
+A local audit of the supplementary package reproduced 348 archived statistical comparisons and the 63 displayed numeric entries in manuscript Table 14. The maximum observed absolute difference in t-interval endpoints was 0.0003 KPI units. End-to-end demand-to-results regeneration has not been independently verified. These checks are not new simulation replications.
 
-End-to-end regeneration of the 30 demand-driven pallet streams, and re-running the verification,
-require the Favorita data.
+## Repeat the archive-only audit
 
-## Pipeline steps
+From the repository root, after installing the dependencies, run:
 
-1 field filter · 2 SKU profile · 3 SKU attributes · 4 SKU physical parameters · 5 compatibility ·
-6 pallet flows · 7 warehouse layout · 8 seven-policy simulation · 9 local sensitivity (16 scenarios) ·
-10 30-seed replications · 11 meat/poultry-share sensitivity · 12 independent CRITIC-fixed calibration ·
-13 factorial, ablation and pre-calibration experiments · 14 figures · 15 English exports.
+```sh
+python 07_Reproducibility_Audit/audit_reproducibility.py --out ../frostflow_audit_output
+```
 
-## Key results (30 seeds)
+The audit stages copies of the existing source files and seed-level results in a temporary directory; it does not launch the complete demand-driven simulation. It checks the update manifest, recomputes statistical tables and bootstrap estimates, and executes the synthetic verification fixture. The archived evidence in the audit folder comes from the prior local supplementary-package audit. It does not certify the full repository or its past versions. Daily aisle-level matrices, daily occupancy records, figure image files, and duplicate result workbooks are not included in this curated upload package; the archive-only audit does not depend on them. Existing online figure files and daily occupancy records are outside this upload and require a separate distribution-rights review. Omitting files from this package does not remove them from GitHub or its history.
 
-See `04_Analysis_Results/replications_summary.csv`, `factorial_summary.csv`, `ablation_summary.csv`
-and `precal_summary.csv`. All reported p-values are in the matching `*_tests.csv` files.
+## Citation and versions
 
-## Licence and citation
+Please cite the manuscript and the Zenodo archive (DOI: [10.5281/zenodo.24862521](https://doi.org/10.5281/zenodo.24862521)). This DOI covers all versions and resolves to the latest one; to refer to a particular set of files, use the version-specific DOI shown on Zenodo or the matching GitHub release tag. The existing repository license is retained; third-party data remain subject to their own terms.
 
-MIT (see `LICENSE`) for the code, results and reports.
-If you use this material, please cite the manuscript and the Zenodo archive
-(DOI: 10.5281/zenodo.24862521).
+## Curated package scope
+
+The curated upload retains source code, model parameters, seed-level and aggregate results, verification reports and the archive-only audit. Existing retained files are matched to the GitHub `main` snapshot `32c9478c5fdabc545a3ee1348fd71f6e4f89787c` by Git blob hash. `PUBLIC_PACKAGE_MANIFEST.csv`, when supplied with the complete package, records SHA-256 checksums for the curated package (excluding itself), not for the entire online repository. The update manifest in the audit folder applies only to the nine-file selective update. No rights over third-party data or reproduced material are asserted; verify distribution rights before public release.
