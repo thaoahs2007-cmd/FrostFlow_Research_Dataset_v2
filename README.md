@@ -13,7 +13,7 @@ The study combines observed retail demand with simulated warehouse attributes, i
 | Directory | Contents |
 |---|---|
 | `02_Source_Code/` | Python preprocessing, simulation, analysis, verification and figure scripts, dependency list, base layout (`warehouse_layout.json`) and parameter sources (`parameter_sources.xlsx`). |
-| `04_Analysis_Results/` | Primary, factorial, ablation, pre-calibration and sensitivity results, including seed-level records and statistical comparisons. |
+| `04_Analysis_Results/` | Primary, factorial, ablation, pre-calibration and sensitivity results, including seed-level records and statistical comparisons, plus simulated daily pallet counts by temperature zone for the base case (`occupancy_daily.csv`). |
 | `05_Verification_Validation/` | Archived real-input verification report, consistency checks and manifest. |
 | `06_Exported_Tables_Figures/` | Selected aggregate tables. Earlier figures already in the online repository may use legacy labels or numbering; no new figure files are included in this package. |
 | `07_Reproducibility_Audit/` | Archive-only statistical audit, synthetic fixture report, and bootstrap evidence. |
@@ -50,7 +50,7 @@ From the repository root, after installing the dependencies, run:
 python 07_Reproducibility_Audit/audit_reproducibility.py --out ../frostflow_audit_output
 ```
 
-The audit stages copies of the existing source files and seed-level results in a temporary directory; it does not launch the complete demand-driven simulation. It checks the update manifest, recomputes statistical tables and bootstrap estimates, and executes the synthetic verification fixture. The archived evidence in the audit folder comes from the prior local supplementary-package audit. It does not certify the full repository or its past versions. Daily aisle-level matrices, daily occupancy records, figure image files, and duplicate result workbooks are not included in this curated upload package; the archive-only audit does not depend on them. Existing online figure files and daily occupancy records are outside this upload and require a separate distribution-rights review. Omitting files from this package does not remove them from GitHub or its history.
+The audit stages copies of the existing source files and seed-level results in a temporary directory; it does not launch the complete demand-driven simulation. It checks the update manifest, recomputes statistical tables and bootstrap estimates, and executes the synthetic verification fixture. The archived evidence in the audit folder comes from the prior local supplementary-package audit. It does not certify the full repository or its past versions. Daily aisle-level matrices are not included in the repository. The archive-only audit does not depend on them, on `occupancy_daily.csv` or on the figure image files. `occupancy_daily.csv` is a simulation output: it contains one row per simulated day with total pallet counts for zones A, B and C, and no SKU, store or sales fields.
 
 ## Citation and versions
 

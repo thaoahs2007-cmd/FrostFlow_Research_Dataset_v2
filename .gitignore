@@ -29,9 +29,8 @@ __pycache__/
 *.pem
 *.key
 
-# Hold detailed daily outputs and internal work out of the public upload.
+# Hold aisle-level daily outputs and internal work out of the public upload.
 aisle_fill_*.csv
-occupancy_daily*.csv
 old_versions/
 07_Internal_Audit/
 *.docx
